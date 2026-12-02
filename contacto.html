@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaWeb | Contacto</title>
+    <link rel="icon" href="WhatsApp Image 2026-12-01 at 10.36.34 PM.jpeg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="fondo-agua" aria-hidden="true">
+    <div class="onda onda-azul"></div>
+    <div class="onda onda-verde"></div>
+    <div class="onda onda-azul onda-chica"></div>
+</div>
+
+<header class="header">
+    <a href="index.html" class="logo"><img src="logo-icono.jpeg" alt="" class="logo-img"> AquaWeb</a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="navbar"><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="problematica.html">Problemática</a><a href="reflexion.html">Reflexión</a><a href="soluciones.html">Soluciones</a><a href="consecuencias.html">Consecuencias</a><a href="contacto.html" class="activo" aria-current="page">Contacto</a></nav>
+</header>
+
+<main>
+<section class="hero-interno"><h1>Tu opinión importa</h1><p>Comparte una idea para ayudar a cuidar el agua.</p></section><section class="seccion">
+    <form id="contactForm" class="formulario">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <label for="mensaje">Tu propuesta:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+        <button type="submit" class="btn">Enviar</button>
+        <p id="respuesta" aria-live="polite"></p>
+    </form>
+</section><section class="seccion"><h2>¿Sobre qué puedes escribirnos?</h2><ul class="lista-check"><li>Una idea para ahorrar agua en casa, la escuela o el trabajo.</li><li>Un problema de agua que veas en tu comunidad.</li><li>Una sugerencia para mejorar este sitio.</li></ul></section>
+</main>
+
+<footer>
+    <p>© 2026 AquaWeb | El futuro del agua está en nuestras manos.</p>
+</footer>
+
+</body>
+</html>

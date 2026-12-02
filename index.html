@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaWeb | Inicio</title>
+    <link rel="icon" href="WhatsApp Image 2026-12-01 at 10.36.34 PM.jpeg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="intro" id="intro" aria-hidden="true">
+    <div class="gota"></div>
+    <span class="salpicadura" style="--x:-120px;--y:-110px"></span>
+    <span class="salpicadura verde" style="--x:110px;--y:-130px"></span>
+    <span class="salpicadura" style="--x:-170px;--y:-30px"></span>
+    <span class="salpicadura verde" style="--x:170px;--y:-50px"></span>
+    <span class="salpicadura verde" style="--x:-70px;--y:-160px"></span>
+    <span class="salpicadura" style="--x:70px;--y:-170px"></span>
+    <img src="logo.jpeg" alt="" class="intro-logo">
+</div>
+<script>
+    try {
+        if (sessionStorage.getItem("aquaIntro")) {
+            document.getElementById("intro").remove();
+        } else {
+            sessionStorage.setItem("aquaIntro", "1");
+        }
+    } catch (e) {}
+</script>
+
+<div class="fondo-agua" aria-hidden="true">
+    <div class="onda onda-azul"></div>
+    <div class="onda onda-verde"></div>
+    <div class="onda onda-azul onda-chica"></div>
+</div>
+
+<header class="header">
+    <a href="index.html" class="logo"><img src="WhatsApp Image 2026-12-01 at 10.36.34 PM.jpeg" alt="" class="logo-img"> AquaWeb</a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="navbar"><a href="index.html" class="activo" aria-current="page">Inicio</a><a href="nosotros.html">Nosotros</a><a href="problematica.html">Problemática</a><a href="reflexion.html">Reflexión</a><a href="soluciones.html">Soluciones</a><a href="consecuencias.html">Consecuencias</a><a href="contacto.html">Contacto</a></nav>
+</header>
+
+<main>
+<div class="slider"><div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1437482078695-6ca2b6f8d4c8?auto=format&fit=crop&w=1600&q=80')"><div class="contenido-slide"><h1>El agua es vida</h1><p>Cuidarla es responsabilidad de todos.</p><a href="problematica.html" class="btn">Conocer más</a></div></div><div class="slide" style="background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1600&q=80')"><div class="contenido-slide"><h1>Sin agua no hay futuro</h1><p>Reflexionemos sobre nuestras acciones.</p><a href="reflexion.html" class="btn">Reflexionar</a></div></div><div class="slide" style="background-image:url('https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=1600&q=80')"><div class="contenido-slide"><h1>El cambio comienza contigo</h1><p>Cada acción cuenta para proteger el agua.</p><a href="soluciones.html" class="btn">Descubrir soluciones</a></div></div><button class="prev" aria-label="Anterior">&#10094;</button><button class="next" aria-label="Siguiente">&#10095;</button></div><section class="seccion"><h2>Bienvenido a AquaWeb</h2><p>Somos un proyecto que explica por qué no debemos desperdiciar el agua, qué problemas enfrenta y qué podemos hacer, desde casa, para protegerla.</p></section><div class="datos"><div class="dato"><strong>97%</strong><span>del agua del planeta es salada y no se puede beber directamente</span></div><div class="dato"><strong>3%</strong><span>es agua dulce, y gran parte está en glaciares o bajo tierra</span></div><div class="dato"><strong>+2 mil millones</strong><span>de personas viven sin acceso a agua potable segura</span></div></div><section class="seccion"><h2>¿Por qué debemos actuar?</h2><p>El agua es indispensable para la vida. La contaminación, el desperdicio y la escasez son desafíos que ya afectan a muchas comunidades, y cada persona puede ayudar a reducirlos.</p><div class="tarjetas"><article class="tarjeta"><span class="icono" aria-hidden="true">🌊</span><h3>Conoce el problema</h3><p>Descubre cómo se contamina, se desperdicia y se agota el agua dulce.</p></article><article class="tarjeta"><span class="icono" aria-hidden="true">💭</span><h3>Reflexiona</h3><p>Piensa qué pasaría si mañana abrieras la llave y no saliera agua.</p></article><article class="tarjeta"><span class="icono" aria-hidden="true">🌱</span><h3>Actúa</h3><p>Hábitos simples en casa pueden ahorrar miles de litros al año.</p></article></div></section><section class="cta"><h2>Empieza hoy</h2><p>Una acción pequeña, repetida todos los días, hace una gran diferencia.</p><a class="btn" href="soluciones.html">Ver soluciones</a></section>
+</main>
+
+<footer>
+    <p>© 2026 AquaWeb | El futuro del agua está en nuestras manos.</p>
+</footer>
+
+</body>
+</html>
